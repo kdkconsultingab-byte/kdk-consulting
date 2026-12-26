@@ -6,8 +6,11 @@
 <title>CookSmart — Cook with what you already have</title>
 <meta name="description" content="Turn the food you already have into simple dinner ideas with CookSmart. Learn how it works and find support and privacy information." />
 <link rel="canonical" href="https://kdkconsulting.se/cooksmart/" />
+<link rel="alternate" hreflang="en" href="https://kdkconsulting.se/cooksmart/" />
+<link rel="alternate" hreflang="sv" href="https://kdkconsulting.se/cooksmart/sv/" />
+<link rel="alternate" hreflang="x-default" href="https://kdkconsulting.se/cooksmart/" />
 <link rel="icon" href="/cooksmart/assets/cooksmart-icon.png" />
-<link rel="stylesheet" href="/cooksmart/style.css?v=20260927-real-screens" />
+<link rel="stylesheet" href="/cooksmart/style.css?v=20261226-locales" />
 </head>
 <body>
     <main>
@@ -19,6 +22,7 @@
           </a>
           <a class="nav-link" href="#how-it-works">How it works</a>
           <a class="button button-small" href="/cooksmart/support/">Support</a>
+          <div class="language-switch" role="group" aria-label="Language"><a href="/cooksmart/" lang="en" hreflang="en" aria-label="English" aria-current="true">EN<span class="lang-long"> English</span></a><a href="/cooksmart/sv/" lang="sv" hreflang="sv" aria-label="Svenska">SV<span class="lang-long"> Svenska</span></a></div>
         </nav>
 
         <div class="hero-grid">
@@ -56,11 +60,11 @@
           <h2 id="demo-heading">See what is in your kitchen. Then decide dinner.</h2>
           <p>CookSmart turns an everyday fridge photo into an editable ingredient list and up to three practical recipe ideas.</p>
         </div>
-        <div class="demo-player" aria-label="CookSmart app screenshots">
+        <div class="demo-player" aria-label="CookSmart app screenshots" data-play="Play demo" data-pause="Pause demo" data-replay="Replay demo">
           <div class="app-demo real-app-demo" style="max-width:240px;margin:0 auto;overflow:hidden;">
-            <div class="demo-scene" data-scene="0"><img src="/cooksmart/assets/app-photos.jpg" alt="CookSmart Photos screen for adding fridge, freezer or pantry photos" width="590" height="1280" style="display:block;width:100%;max-width:240px;height:auto;" /></div>
-            <div class="demo-scene" data-scene="1" hidden><img src="/cooksmart/assets/app-ingredients.jpg" alt="CookSmart ingredient list with detected foods and portions for two people" width="590" height="1280" style="display:block;width:100%;max-width:240px;height:auto;" /></div>
-            <div class="demo-scene" data-scene="2" hidden><img src="/cooksmart/assets/app-recipes.jpg" alt="CookSmart showing three meal suggestions and cooking times" width="590" height="1280" style="display:block;width:100%;max-width:240px;height:auto;" /></div>
+            <div class="demo-scene" data-scene="0" data-caption="1. Add photos of your food."><img src="/cooksmart/assets/app-photos.jpg" alt="CookSmart Photos screen for adding fridge, freezer or pantry photos" width="590" height="1280" style="display:block;width:100%;max-width:240px;height:auto;" /></div>
+            <div class="demo-scene" data-scene="1" data-caption="2. Review ingredients and portions." hidden><img src="/cooksmart/assets/app-ingredients.jpg" alt="CookSmart ingredient list with detected foods and portions for two people" width="590" height="1280" style="display:block;width:100%;max-width:240px;height:auto;" /></div>
+            <div class="demo-scene" data-scene="2" data-caption="3. Choose from the recipe suggestions." hidden><img src="/cooksmart/assets/app-recipes.jpg" alt="CookSmart showing three meal suggestions and cooking times" width="590" height="1280" style="display:block;width:100%;max-width:240px;height:auto;" /></div>
           </div>
           <div class="demo-controls" hidden>
             <button class="button button-small" type="button" id="demo-play">Play 12-second demo</button>
@@ -72,6 +76,7 @@
           </div>
           <p class="demo-caption" id="demo-caption" aria-live="polite">1. Add photos of your food.</p>
           <p class="demo-disclaimer">Real app screenshots from separate test runs. Recipes and processing times vary.</p>
+          <!-- A fourth actual-dish demo scene can be added here after a verified cooking test and permission to publish its photo. Use the same data-scene/data-caption and matching data-step button; update demo duration. No illustrative or unrelated photo may be labelled as a cooked CookSmart result. -->
           <noscript><p>Add food photos, review the ingredients, then pick a recipe. Enable JavaScript to play the walkthrough.</p></noscript>
         </div>
       </section>
@@ -127,6 +132,6 @@
         <p>Made by <a href="/">KDK Consulting AB</a> · <a href="/cooksmart/support/">Support</a> · <a href="/cooksmart/privacy/">Privacy</a> · <a href="mailto:info@kdkconsulting.se">info@kdkconsulting.se</a></p>
       </footer>
     </main>
-<script src="/cooksmart/demo.js?v=20260928-photos" defer></script>
+<script src="/cooksmart/demo.js?v=20261226-locales" defer></script>
 </body>
 </html>

@@ -5,7 +5,8 @@
   const buttons = [...player.querySelectorAll('[data-step]')];
   const play = player.querySelector('#demo-play');
   const caption = player.querySelector('#demo-caption');
-  const captions = ['1. Add photos of your food.', '2. Review ingredients and portions.', '3. Choose from the recipe suggestions.'];
+  const captions = scenes.map(scene => scene.dataset.caption);
+  const labels = { play: player.dataset.play, pause: player.dataset.pause, replay: player.dataset.replay };
   let step = 0;
   let timer = null;
   let running = false;
@@ -21,7 +22,7 @@
     timer = null;
     running = false;
     player.classList.remove('is-playing');
-    play.textContent = finished ? 'Replay demo' : 'Play demo';
+    play.textContent = finished ? labels.replay : labels.play;
   }
   function tick() {
     timer = setTimeout(() => {
@@ -39,7 +40,7 @@
     if (finished) { show(0); finished = false; }
     running = true;
     player.classList.add('is-playing');
-    play.textContent = 'Pause demo';
+    play.textContent = labels.pause;
     tick();
   });
   buttons.forEach((button, i) => button.addEventListener('click', () => {
